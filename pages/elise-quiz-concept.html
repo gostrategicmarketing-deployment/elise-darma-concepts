@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bottleneck Quiz | Concept for Elise Darma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;0,900;1,900&display=swap" rel="stylesheet">
+<style>:root{
+  --red:#B50D13;--red-dk:#8f0a0f;--olive:#28351B;--olive-2:#3a4a2a;--lilac:#DFC9E2;--lilac-2:#EEE2F0;
+  --mauve:#7A5583;--chart:#EBEA60;--off:#F4F3EF;--ink:#1f1f1c;--muted:#4f4c48;--line:#e3dde4;
+  --r-lg:22px;--r-md:14px;--shadow:0 18px 40px -18px rgba(40,53,27,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Montserrat,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--red)}
+:focus-visible{outline:3px solid var(--olive);outline-offset:3px;border-radius:6px}
+.concept{background:var(--olive);color:#f2f1e6;font-size:12px;text-align:center;padding:7px 14px;letter-spacing:.02em}
+.concept b{color:var(--chart)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.narrow{max-width:680px;margin:0 auto}
+section{padding:72px 0}
+@media(max-width:700px){section{padding:52px 0}}
+h1,h2,h3{color:var(--olive);line-height:1.12;margin:0 0 18px;letter-spacing:-.015em}
+h1{font-size:clamp(34px,5.6vw,58px);font-weight:900}
+h2{font-size:clamp(28px,3.8vw,40px);font-weight:900}
+h3{font-size:20px;font-weight:800;letter-spacing:0}
+h1 em{color:var(--red);font-style:italic}
+p{margin:0 0 16px}
+.lead{font-size:clamp(18px,2vw,21px);color:#34322e;max-width:600px}
+.kicker{display:inline-block;font-weight:800;font-size:13px;color:var(--olive);background:var(--chart);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-size:16px;letter-spacing:.03em;text-transform:uppercase;padding:16px 32px;border-radius:999px;border:0;cursor:pointer;box-shadow:0 12px 24px -10px rgba(181,13,19,.6);transition:transform .15s ease,background .15s ease}
+.btn:hover{background:var(--red-dk);transform:translateY(-1px)}
+.btn.block{width:100%}
+.under{font-size:14px;color:var(--muted);margin-top:12px}
+.band{background:var(--lilac)}
+.band-soft{background:var(--lilac-2)}
+.off{background:var(--off)}
+.dark{background:var(--olive);color:#eef0e2}
+.dark h2,.dark h3{color:#fff}
+.grid{display:grid;gap:22px}
+@media(min-width:820px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:1.05fr .95fr;align-items:center}}
+.panel{background:#fff;border-radius:var(--r-lg);padding:28px;box-shadow:var(--shadow)}
+.list{list-style:none;padding:0;margin:0}
+.list li{position:relative;padding:10px 0 10px 34px;border-bottom:1px solid var(--line)}
+.list li:last-child{border-bottom:0}
+.list li:before{content:"";position:absolute;left:2px;top:15px;width:18px;height:18px;border-radius:50%;background:var(--chart) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%2328351B' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.val{float:right;color:var(--muted);font-size:14px;font-weight:600;margin-left:12px}
+.price-card{background:#fff;border-radius:28px;padding:34px 28px;text-align:center;box-shadow:var(--shadow);border:3px solid var(--olive);max-width:520px;margin:0 auto}
+.price-row{display:flex;align-items:baseline;justify-content:center;gap:14px;margin:6px 0 4px}
+.was{font-weight:700;color:var(--muted);text-decoration:line-through;font-size:22px}
+.now{font-weight:900;color:var(--olive);font-size:72px;line-height:1;background:var(--chart);padding:4px 18px;border-radius:14px;transform:rotate(-3deg);display:inline-block}
+.todo{background:#fff8cf;border:1px dashed #c9b800;color:#5c5300;font-size:13px;border-radius:10px;padding:10px 12px;margin-top:14px;text-align:left}
+.quote{font-size:19px;font-weight:600;color:var(--olive);margin:0 0 12px}
+.who{font-size:14px;color:var(--muted);display:flex;align-items:center;gap:10px}
+.av{width:38px;height:38px;border-radius:50%;background:var(--lilac);display:grid;place-items:center;font-weight:800;color:var(--olive);font-size:14px;flex:none}
+.logos{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;justify-content:center;color:var(--mauve);font-weight:800;font-size:15px;letter-spacing:.02em}
+details{background:#fff;border-radius:var(--r-md);padding:0 20px;margin-bottom:10px;border:1px solid var(--line)}
+summary{font-weight:800;color:var(--olive);cursor:pointer;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:22px;line-height:1;color:var(--red)}
+details[open] summary:after{content:"\2212"}
+details p{padding-bottom:16px;margin:0}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;transform:translateY(110%);transition:transform .25s ease}
+.sticky.on{transform:none}
+.sticky .t{font-size:13px;line-height:1.3;color:var(--muted);flex:1}
+.sticky .t b{color:var(--olive);font-size:15px;display:block}
+.sticky .btn{min-height:48px;padding:12px 18px;font-size:14px}
+@media(min-width:900px){.sticky{display:none}}
+.band a:not(.btn),.rhead a:not(.btn){color:var(--olive);font-weight:700}
+footer{background:#1d2614;color:#c8ccb9;font-size:13px;padding:34px 0 90px}
+footer p{max-width:760px}
+/* phone mockup */
+.phone{width:290px;max-width:100%;background:#16160f;border-radius:44px;padding:12px;box-shadow:0 40px 70px -30px rgba(40,53,27,.55);margin:0 auto;position:relative}
+.phone:before{content:"";position:absolute;top:20px;left:50%;transform:translateX(-50%);width:84px;height:22px;background:#16160f;border-radius:20px;z-index:3}
+.screen{background:#fff;border-radius:34px;overflow:hidden;min-height:540px;position:relative}
+.ig-top{display:flex;align-items:center;gap:9px;padding:46px 14px 10px;font-size:13px}
+.ig-top .dp{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--lilac),var(--mauve))}
+.ig-top small{display:block;color:#6b6b6b;font-size:11px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.hero{background:var(--lilac);padding:56px 0 64px;overflow:hidden}
+.hero .grid{align-items:center}
+.qprev .screen{padding:46px 18px 22px;background:var(--off);min-height:0}
+.qprev .step{font-size:11px;font-weight:800;color:var(--mauve);margin-bottom:6px}
+.qprev .bar{height:6px;border-radius:6px;background:#e6e0e6;margin-bottom:16px;overflow:hidden}
+.qprev .bar i{display:block;height:100%;width:43%;background:var(--red)}
+.qprev h4{font-size:17px;line-height:1.3;color:var(--olive);margin:0 0 14px}
+.qprev .o{background:#fff;border:2px solid var(--lilac);border-radius:12px;padding:12px;font-size:13px;font-weight:600;margin-bottom:9px}
+.qprev .o.sel{border-color:var(--red);background:#fff4f4}
+.chip{position:absolute;right:-18px;bottom:62px;background:var(--olive);color:#fff;border-radius:16px;padding:12px 14px;font-size:12px;box-shadow:var(--shadow);width:170px;animation:pop .6s .8s both}
+.chip b{display:block;color:var(--chart);font-size:15px}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+@media(max-width:819px){.chip{right:6px}}
+.stuck{display:grid;gap:18px}
+@media(min-width:760px){.stuck{grid-template-columns:1fr 1fr}}
+.stuck .panel h3{display:flex;align-items:center;gap:12px}
+.ico{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;flex:none}
+.ico.a{background:var(--chart)}.ico.b{background:var(--lilac)}
+.app{max-width:640px;margin:0 auto;padding:30px 20px 70px;min-height:80vh}
+.app .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;font-size:14px;color:var(--muted);font-weight:700}
+.back{background:none;border:0;color:var(--olive);font:700 14px Montserrat,Arial,sans-serif;cursor:pointer;padding:8px 0;min-height:44px}
+.back[disabled]{visibility:hidden}
+.prog{height:10px;background:var(--lilac-2);border-radius:10px;overflow:hidden;margin-bottom:28px}
+.prog i{display:block;height:100%;background:var(--red);border-radius:10px;transition:width .35s ease}
+.app h2{text-align:left;font-size:clamp(24px,4vw,32px)}
+.opt{display:flex;align-items:center;gap:14px;width:100%;min-height:62px;text-align:left;background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px 18px;margin:12px 0;font:600 17px/1.35 Montserrat,Arial,sans-serif;color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s}
+.opt:hover{border-color:var(--mauve)}
+.opt .dot{width:22px;height:22px;border-radius:50%;border:2px solid var(--mauve);flex:none}
+.opt.sel{border-color:var(--red);background:#fff5f5}.opt.sel .dot{background:var(--red);border-color:var(--red);box-shadow:inset 0 0 0 4px #fff}
+.react{min-height:26px;font-size:15px;color:var(--olive);font-weight:700;margin-top:10px}
+.hide{display:none!important}
+.gate .panel{text-align:left}
+label{display:block;font-weight:700;font-size:14px;color:var(--olive);margin-bottom:6px}
+input{width:100%;min-height:54px;padding:14px 16px;border:2px solid var(--line);border-radius:14px;font:500 17px Montserrat,Arial,sans-serif;margin-bottom:16px}
+input:focus{border-color:var(--olive);outline:none}
+.err{color:var(--red);font-size:14px;font-weight:700;margin:-8px 0 12px}
+.rhead{background:var(--lilac);padding:46px 0 40px;text-align:center}
+.meter{max-width:520px;margin:22px auto 0;background:#fff;border-radius:18px;padding:18px 20px;text-align:left;box-shadow:var(--shadow)}
+.meter .row{display:flex;justify-content:space-between;font-weight:800;font-size:14px;color:var(--olive);margin-bottom:8px}
+.track{height:14px;border-radius:14px;background:linear-gradient(90deg,var(--red),#e9b9bb 50%,#9aa58c 50%,var(--olive));position:relative}
+.track .mk{position:absolute;top:50%;width:26px;height:26px;border-radius:50%;background:#fff;border:4px solid var(--olive);transform:translate(-50%,-50%);box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.meter .lean{font-size:14px;color:var(--muted);margin-top:12px;text-align:center}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding:16px 0 16px 56px;border-bottom:1px solid var(--line)}
+.steps li:before{content:counter(s);position:absolute;left:0;top:14px;width:38px;height:38px;border-radius:50%;background:var(--chart);color:var(--olive);font-weight:900;display:grid;place-items:center}
+.steps li b{color:var(--olive)}
+</style></head>
+<body>
+<div class="concept"><b>Concept draft</b> prepared for Elise Darma's review. Not published or approved by Elise. Buttons and forms are for demonstration only.</div>
+
+<main id="intro">
+<header class="hero"><div class="wrap grid split">
+<div>
+<span class="kicker">Free 60-second quiz</span>
+<h1>Why isn't social media selling for you <em>yet</em>?</h1>
+<p class="lead">Doing too much, or not being seen? Seven quick taps tell you which one is holding your sales back, and exactly what I'd fix first if I were in your shoes.</p>
+<button class="btn" type="button" onclick="startQuiz()">Find my bottleneck</button>
+<p class="under">From Elise Darma, educator to 56,000+ paying students. Your result is free. If you want my help after, the paid options start at $47.</p>
+</div>
+<div style="position:relative">
+<div class="phone qprev" aria-hidden="true"><div class="screen">
+<div class="step">Question 3 of 7</div>
+<div class="bar"><i></i></div>
+<h4>Do you have an offer that has already sold?</h4>
+<div class="o">Not yet, I'm still testing</div>
+<div class="o">A few sales, mostly referrals</div>
+<div class="o sel">Yes, it sells when people find it</div>
+<div class="o">Yes, more than one offer</div>
+<div style="text-align:center;font-size:12px;color:var(--muted);margin-top:14px">4 more to go</div>
+</div></div>
+<div class="chip" aria-hidden="true">Your bottleneck<b>Reach, not effort</b>Here's what to do this week</div>
+</div>
+</div></header>
+
+<section><div class="wrap">
+<div class="narrow" style="text-align:center">
+<h2>Most people are stuck in one of two places</h2>
+<p class="lead" style="margin:0 auto 34px">After 15 years in social media, I've noticed it's almost never effort. The fix depends on which kind of stuck you are.</p>
+</div>
+<div class="stuck">
+<div class="panel"><h3><span class="ico a" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#28351B" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span>Doing too much</h3><p>Every format, every trend, every "post three times a day" rule. Lots of hours, nothing good enough to sell.</p></div>
+<div class="panel"><h3><span class="ico b" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#28351B" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/></svg></span>Not being seen</h3><p>Your content works when the right people find it. The algorithm just shows it to a sliver of your own followers.</p></div>
+</div>
+<p style="text-align:center;margin-top:34px"><button class="btn" type="button" onclick="startQuiz()">Which one am I?</button></p>
+</div></section>
+
+<section class="off"><div class="wrap narrow" style="text-align:center">
+<p class="quote">"Elise is an amazing Instagram expert and teacher. She's smart, articulate and very focused."</p>
+<p class="who" style="justify-content:center"><span class="av">MS</span>Michael Stelzner, Social Media Examiner</p>
+<p class="logos" style="margin-top:26px" aria-label="Recommended by">Amy Porterfield <span>Michael Stelzner</span> <span>Jess Catorc, Teachable</span></p>
+<p class="under">Elise Darma has taught 56,000+ paying students.</p>
+</div></section>
+</main>
+
+<main id="quiz" class="hide"><div class="app" aria-live="polite">
+<div class="top"><button class="back" id="back" type="button" onclick="goBack()">&larr; Back</button><span id="count"></span></div>
+<div class="prog"><i id="bar" style="width:0"></i></div>
+<h2 id="qtext"></h2>
+<div id="opts" role="radiogroup"></div>
+<p class="react" id="react"></p>
+</div></main>
+
+<main id="gate" class="hide"><div class="app gate">
+<div class="prog"><i style="width:100%"></i></div>
+<h2>Done. Your result is ready.</h2>
+<p class="lead">Where should I send your bottleneck breakdown? It's a short email with your result and three free fixes. You'll see your result on the next screen too.</p>
+<form class="panel" onsubmit="return showResult(event)" novalidate>
+<label for="fn">First name (optional)</label><input id="fn" autocomplete="given-name">
+<label for="em">Email</label><input id="em" type="email" autocomplete="email" inputmode="email">
+<p class="err hide" id="err">Add your email so I can send your breakdown.</p>
+<button class="btn block" type="submit">Show my result</button>
+<p class="under" style="text-align:center">No spam. Unsubscribe anytime.</p>
+</form>
+</div></main>
+
+<main id="resA" class="hide">
+<header class="rhead"><div class="wrap narrow">
+<span class="kicker" id="aKick">Your result: The Burned-Out Poster</span>
+<h1 id="aH1" style="font-size:clamp(32px,5vw,50px)">You're not doing too little. You're doing too <em>much</em>.</h1>
+<div class="meter" role="img" aria-label="Where your answers landed between a focus problem and a reach problem"><div class="row"><span>Focus problem</span><span>Reach problem</span></div><div class="track"><span class="mk"></span></div><p class="lean"></p></div>
+</div></header>
+<section><div class="wrap narrow">
+<p id="aIntro"><b><span class="nm">Friend</span>, here's what your answers say.</b> You're putting real hours into Instagram and getting crickets back. That isn't a talent problem. It's a too-many-formats problem. When you chase every trend, nothing gets good enough to sell.</p>
+<p>I hit the same wall. As a new mom working 4 hours a day, I cut everything down to one Reel style, one Story format, one carousel and one DM flow. In 30 days: 14,000 Story views (10x my usual), 3,000+ new email subscribers, posts with 2,000+ comments, and 80% less time on Instagram.</p>
+<p class="under" style="margin-top:-6px">My own results in 30 days. Not typical; yours will vary.</p>
+<div class="panel" style="margin-top:18px"><p class="quote" style="margin:0">"First time ever I got a sale from my story. It is sooooo exciting!"</p><p class="who" style="margin-top:10px"><span class="av">CL</span>Crazyplanner Lady, One &amp; Done student</p></div>
+<div class="panel" style="margin-top:14px"><p class="quote" style="margin:0">"I have been stuck for 3 years... It actually went up to 3.1k views."</p><p class="who" style="margin-top:10px"><span class="av">SM</span>Sabrina Mabel, student</p></div>
+<h2 style="margin-top:36px;font-size:28px">Do this this week (free)</h2>
+<ol class="steps">
+<li><b>Pick one Reel style and stick with it.</b> Use the same structure for every Reel for two weeks so your audience learns what to expect.</li>
+<li><b>Move the answer into your DMs.</b> End posts with "comment a keyword and I'll send it to you." Comments go up, and every one is a conversation.</li>
+<li><b>Post one Story a day, same format.</b> One that gets watched beats five that get skipped.</li>
+</ol>
+<h2 style="margin-top:36px;font-size:28px">Bought an Instagram course before and still feel behind?</h2>
+<p>Most Instagram courses throw 50+ scattered ideas at you and say "good luck." This is the opposite. Four formats, one of each, and permission to stop doing everything else. Less to learn is the whole point.</p>
+</div></section>
+<section class="band"><div class="wrap">
+<div class="price-card">
+<h3 style="font-size:24px">Four formats. Nothing else to learn.</h3>
+<p>One &amp; Done gives you the 1-1-1-1 Method: the Riddle Reveal Reel, Story Seller, Conversion Carousel and Carpe DM flow, with 70 real examples and 5 bonuses (stated total value $1,314).</p>
+<div class="price-row"><span class="was">$197</span><span class="now">$67</span></div>
+<p class="under" style="margin-bottom:18px">One payment. Instant access.</p>
+<a class="btn block" href="#" onclick="return false">Get One &amp; Done</a>
+<p class="under">Students with under 500 followers are booking clients with it. The Riddle Reveal works with or without showing your face. About 30 to 60 minutes a week once it's running, and the 7-Day Implementation Guide gets all four formats live in a week.</p>
+<p class="under">At checkout you'll see an optional $27 add-on. You don't need it to use One &amp; Done. Digital product, all sales final under Elise's current policy.</p>
+<p class="todo">[For Elise's team: proposed 14-day "do the work" guarantee would replace the all-sales-final line. Add 2 to 3 student wins from accounts under 1,000 followers here.]</p>
+</div>
+<p style="text-align:center;margin-top:22px"><a href="#" onclick="flip('B');return false">Already have content that sells? See the other result</a></p>
+</div></section>
+</main>
+
+<main id="resB" class="hide">
+<header class="rhead"><div class="wrap narrow">
+<span class="kicker">Your result: The Ready-to-Scale Seller</span>
+<h1 style="font-size:clamp(32px,5vw,50px)">Your content works. Not enough people are <em>seeing</em> it.</h1>
+<div class="meter" role="img" aria-label="Where your answers landed between a focus problem and a reach problem"><div class="row"><span>Focus problem</span><span>Reach problem</span></div><div class="track"><span class="mk"></span></div><p class="lean"></p></div>
+</div></header>
+<section><div class="wrap narrow">
+<p><b><span class="nm">Friend</span>, you've already done the hard part.</b> You have an offer that sells and content that converts when it lands. Your bottleneck is reach. Organic decides who sees you, and most of the time it's a sliver of your own followers.</p>
+<p>Here's my confession as an "Instagram person": I prefer ads now. My best ones don't even look like ads. Text-only posts, iPhone videos, screenshots of DMs, all started at $5 a day.</p>
+<h2 style="margin-top:36px;font-size:28px">Do this this week (free)</h2>
+<ol class="steps">
+<li><b>Find your three best posts from the last 90 days.</b> Sort by saves and DMs, not likes.</li>
+<li><b>Turn one into a text-only ad.</b> Same words, no design. Start it at $5 a day.</li>
+<li><b>Judge it by cost per customer.</b> Breaking even on the first sale is a win when your customers buy from you again.</li>
+</ol>
+<p>On my first maternity leave I let an agency spend $35,000 on "quality leads." Only a handful ever bought. Since then I count customers, not leads.</p>
+<h2 style="margin-top:36px;font-size:28px">Bought an ads course before?</h2>
+<p>Most ad courses teach you Ads Manager. The vault gives you the ads: the text posts, iPhone videos and DM screenshots I paid to test, with a breakdown of why each one works.</p>
+<h2 style="margin-top:36px;font-size:28px">Why not just use the free Ad Library?</h2>
+<p>The Ad Library shows you what other people run. It doesn't tell you which ads made money, or why. Every ad in my vault comes with a video breakdown of why it works, and Goldie helps you write your own version.</p>
+</div></section>
+<section class="band"><div class="wrap">
+<div class="price-card">
+<h3 style="font-size:24px">See the ads I actually run.</h3>
+<p>Ads Vault is my personal library of ads backed by $2.4M in testing, with Goldie, an AI trained on them, and the $5/Day Ads Workshop, plus 3 bonuses (stated total value $2,479). Over 6 years of my own testing, I've gotten at least 2x back on cold traffic (my results, not typical).</p>
+<div class="price-row"><span class="was">$197</span><span class="now">$47</span></div>
+<p class="under" style="margin-bottom:18px">Founding member price. One payment.</p>
+<a class="btn block" href="#" onclick="return false">Open the Ads Vault</a>
+<p class="under">No designer or video shoot needed: the vault shows you how to turn posts you already have into ads. Digital product, all sales final under Elise's current policy.</p>
+<p class="todo">[For Elise's team: proposed 30-day guarantee would replace the all-sales-final line. Add one Ads Vault member result here.]</p>
+</div>
+<p style="text-align:center;margin-top:22px"><a href="#" onclick="flip('A');return false">No traction organically yet? See the other result</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap"><p>Concept mockup prepared for Elise Darma. Results described are Elise's own and are not typical; individual results vary. This site is not part of or endorsed by Instagram or Meta.</p></div></footer>
+
+<script>
+const Q=[
+["How much time do you spend on Instagram content each week?",[["More than 5 hours, and it's draining me",2,0],["2 to 5 hours",1,0],["Under 2 hours, I've got a system",0,1],["Almost none. I want to, I just don't have the time",1,0]]],
+["When you post, what usually happens?",[["Crickets. A few likes, no DMs",2,0],["Some engagement, rarely any sales",1,0],["Some posts do really well, I can't predict which",0,1],["My posts convert when the right people see them",0,2]]],
+["Do you have an offer that has already sold?",[["Not yet, I'm still testing",2,0],["A few sales, mostly friends and referrals",0,1],["Yes, it sells when people find it",0,2],["Yes, and I have more than one offer",0,2]]],
+["What's your relationship with ads right now?",[["Never tried them, and they scare me",0,1],["I boosted a post once and wasted money",0,2],["I want to, I just don't know what to say",0,2],["I run them but need fresh creative",0,2]]],
+["Which sounds most like you?",[["\"I don't know what to post.\"",2,0],["\"I post, but nobody DMs me.\"",2,0],["\"My best content dies after 48 hours.\"",0,2],["\"I want sales that don't depend on me posting.\"",0,2]]],
+["How many people follow you?",[["Under 1,000",1,0],["1,000 to 10,000",1,1],["10,000 or more",0,1]]],
+["If you could fix one thing in the next 30 days, what would it be?",[["Get my time back and stop burning out",2,0],["Get my first steady leads from Instagram",2,0],["Find buyers beyond my current followers",0,2],["Have sales come in while I'm offline",0,2]]]
+];
+const R=["Noted.",["Crickets. I've been there.","That's usually a format problem.","That tells me your content can work.","Then your content isn't the problem."],"Good to know.",["Totally fair.","Boosting and ads aren't the same thing. More on that soon.","That's the easiest one to fix.","Then fresh angles are the gap."],"Got it.","Almost there.","Last one done."];
+let i=0,ans=[];
+const $=id=>document.getElementById(id);
+function show(id){["intro","quiz","gate","resA","resB"].forEach(x=>$(x).classList.toggle("hide",x!==id));scrollTo(0,0)}
+function startQuiz(){i=0;ans=[];show("quiz");render()}
+function render(){
+ $("bar").style.width=(i/Q.length*100)+"%";
+ $("count").textContent="Question "+(i+1)+" of "+Q.length;
+ $("qtext").textContent=Q[i][0];$("react").textContent="";
+ $("back").disabled=i===0;
+ const o=$("opts");o.innerHTML="";
+ Q[i][1].forEach((a,k)=>{const b=document.createElement("button");b.type="button";b.className="opt"+(ans[i]===k?" sel":"");b.setAttribute("role","radio");b.setAttribute("aria-checked",ans[i]===k);b.innerHTML='<span class="dot" aria-hidden="true"></span>';b.append(a[0]);b.onclick=()=>pick(k,b);o.appendChild(b)});
+ o.querySelector("button").focus({preventScroll:true});
+}
+function pick(k,b){ans[i]=k;[...$("opts").children].forEach(x=>{x.classList.remove("sel");x.setAttribute("aria-checked","false")});b.classList.add("sel");b.setAttribute("aria-checked","true");$("react").textContent=Array.isArray(R[i])?R[i][k]:R[i];$("bar").style.width=((i+1)/Q.length*100)+"%";
+ setTimeout(()=>{i++;if(i<Q.length)render();else{show("gate");$("fn").focus()}},420)}
+function goBack(){if(i>0){i--;render()}}
+function score(){let O=0,P=0;ans.forEach((k,q)=>{O+=Q[q][1][k][1];P+=Q[q][1][k][2]});return{O,P}}
+function showResult(e){e.preventDefault();const em=$("em").value.trim();
+ if(!/^\S+@\S+\.\S+$/.test(em)){$("err").classList.remove("hide");$("em").setAttribute("aria-invalid","true");$("em").focus();return false}
+ const n=$("fn").value.trim()||"Friend";document.querySelectorAll(".nm").forEach(x=>x.textContent=n);
+ const s=score(),t=s.O+s.P||1,fp=Math.round(s.O/t*100);
+ const pos=Math.min(92,Math.max(8,100-fp));document.querySelectorAll(".track .mk").forEach(x=>x.style.left=pos+"%");
+ const lean=fp>=65?"Your answers point clearly to a focus problem.":fp<=35?"Your answers point clearly to a reach problem.":"You're close to the middle, so start with the result below and keep the other in mind.";
+ document.querySelectorAll(".lean").forEach(x=>x.textContent=lean);
+ if(ans[0]===3){$("aKick").textContent="Your result: The Stretched-Thin Starter";$("aH1").innerHTML="You don't need more time. You need fewer <em>formats</em>.";}
+ if(ans[0]>=2)$("aIntro").innerHTML='<b>'+esc(n)+', here\'s what your answers say.</b> You keep your Instagram time low, which is smart. The catch is that the time you do spend isn\'t turning into DMs yet. That\'s a format problem, not an effort problem: a few repeatable formats do the work that random posts can\'t.';
+ flip(s.P>s.O?"B":"A");return false}
+function esc(t){return t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function flip(r){show(r==="A"?"resA":"resB")}
+</script>
+</body></html>
