@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One &amp; Done: the 1-1-1-1 Method (concept)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#B50D13;--olive:#28351B;--lilac:#DFC9E2;--mauve:#BA9FC1;--mauve-ink:#7A5583;--chart:#EBEA60;--bg:#F0F0F7;--soft:#F7F7FB;--line:#E6E6EE;--ink:#000;--muted:#4f4c48}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.concept{background:var(--olive);color:#f2f1e6;font-size:12px;text-align:center;padding:7px 14px;letter-spacing:.02em}
+.concept b{color:var(--chart)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.narrow{max-width:720px;margin:0 auto}
+section{padding:64px 0}
+h1,h2,h3{font-weight:700;line-height:1.15;color:var(--ink)}
+h1 em,h2 em{color:var(--red);font-style:italic}
+h1{font-size:clamp(34px,6vw,56px);letter-spacing:-.01em}
+h2{font-size:clamp(27px,4.2vw,40px);margin-bottom:18px}
+h3{font-size:19px;margin-bottom:6px}
+p+p{margin-top:14px}
+.eyebrow{display:inline-block;background:var(--chart);color:var(--olive);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:150px;margin-bottom:18px}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+/* buttons: her live style, red pill, white uppercase 400 */
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;text-transform:uppercase;font-weight:400;font-size:16px;letter-spacing:.04em;padding:18px 34px;border-radius:150px;text-align:center;box-shadow:0 10px 24px rgba(181,13,19,.25);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.full{display:block;width:100%}
+.under{font-size:14px;color:var(--muted);margin-top:10px}
+.todo{background:#FFF7C2;border:2px dashed #C9B800;color:#4a4300;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.45;margin-top:14px}
+.todo b{color:#3a3400}
+/* hero */
+.hero{padding:44px 0 56px;background:linear-gradient(180deg,var(--bg) 0%,var(--lilac) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero .sub{font-size:19px;margin:18px 0 26px;max-width:560px}
+.hero .sub b{font-weight:700}
+.freelink{display:inline-block;margin-top:4px;padding:12px 0;font-size:15px;font-weight:600;color:var(--mauve-ink)}
+.phone{position:relative;justify-self:center;max-width:300px}
+.phone img{border-radius:28px;box-shadow:0 24px 60px rgba(40,53,27,.25)}
+.trust{display:flex;align-items:center;gap:14px;margin-top:30px;padding-top:22px;border-top:1px solid rgba(0,0,0,.08);max-width:560px}
+.trust img{width:52px;height:52px;border-radius:50%;flex:none}
+.trust q{font-style:italic;font-size:15px}
+.trust .who{font-size:13px;color:var(--muted);margin-top:2px}
+.stat-strip{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;font-size:14px;font-weight:600;color:var(--olive)}
+/* problem */
+.problem{background:#fff;text-align:center}
+.problem .q{font-size:clamp(20px,3vw,26px);font-weight:600;color:var(--mauve-ink)}
+.problem .big{font-size:clamp(22px,3.4vw,30px);font-weight:700;margin-top:14px}
+/* founder story */
+.story-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+.story-grid .photo img{border-radius:20px}
+.results{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.res{background:#fff;border-radius:16px;padding:14px;border:1px solid var(--line)}
+.res .n{font-size:24px;font-weight:800;color:var(--red);line-height:1.1}
+.res .l{font-size:14px;font-weight:600;margin:4px 0 10px}
+.res img{border-radius:10px;border:1px solid var(--line);width:100%;height:150px;object-fit:contain;background:var(--soft)}
+.honest{margin-top:22px;background:var(--olive);color:#f2f1e6;border-radius:16px;padding:18px 20px;font-size:16px}
+/* students */
+.students{background:#fff}
+.wall{columns:3 260px;column-gap:16px;margin-top:26px}
+.tm{break-inside:avoid;background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:12px;margin-bottom:16px}
+.tm img{border-radius:10px}
+.tm figcaption{font-size:14px;font-weight:600;margin-top:10px}
+.swipe{display:none;text-align:center;font-size:13px;color:var(--muted);margin-top:8px}
+.tm figcaption span{display:block;font-weight:500;color:var(--muted);font-size:13px}
+/* formats */
+.formats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.fmt{background:#fff;border-radius:18px;padding:20px;border-top:6px solid var(--mauve)}
+.fmt .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--chart);font-weight:800;margin-bottom:12px}
+.fmt .job{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--red);margin-bottom:6px}
+.fmt p{font-size:15px}
+.flow{display:flex;justify-content:space-between;gap:8px;margin-top:20px;font-size:14px;font-weight:700;color:var(--mauve-ink);flex-wrap:wrap}
+/* inside */
+.inside{background:#fff}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+.shots figure{background:var(--soft);border-radius:16px;padding:10px;border:1px solid var(--line)}
+.shots img{border-radius:10px}
+.shots figcaption{font-size:14px;font-weight:600;margin:10px 4px 2px}
+.gets{list-style:none;margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:10px 28px}
+.gets li{padding-left:30px;position:relative;font-size:16px}
+.gets li:before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.gets b{font-weight:700}
+.start{margin-top:24px;background:var(--lilac);border-radius:16px;padding:18px 20px;font-weight:600}
+/* not a template pack */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.vs div{border-radius:16px;padding:20px}
+.vs .them{background:#fff;border:1px solid var(--line)}
+.vs .us{background:var(--olive);color:#f2f1e6}
+.vs .us h3{color:var(--chart)}
+.vs ul{margin:10px 0 0 18px;font-size:15px}
+.pull{margin-top:22px;font-size:18px;font-style:italic;font-weight:600;text-align:center}
+.pull span{display:block;font-style:normal;font-weight:500;font-size:14px;color:var(--muted);margin-top:6px}
+/* fit */
+.fit{display:grid;grid-template-columns:1.3fr .7fr;gap:16px;margin-top:22px}
+.fit .yes{background:#fff;border-radius:16px;padding:22px}
+.fit .no{background:transparent;border:2px solid var(--mauve);border-radius:16px;padding:22px}
+.fit ul{list-style:none}
+.fit li{padding:7px 0;border-bottom:1px solid var(--line);font-size:16px}
+.fit li:last-child{border-bottom:0}
+.fit li i{font-style:normal;color:var(--mauve-ink);font-weight:600}
+/* offer */
+.offer{background:var(--lilac)}
+.box{max-width:640px;margin:0 auto;background:#fff;border-radius:26px;padding:34px 30px;box-shadow:0 24px 60px rgba(40,53,27,.15);text-align:center}
+.box img.mock{margin:0 auto 18px;max-height:230px;width:auto}
+.box ul{list-style:none;text-align:left;margin:18px 0 22px}
+.box li{padding:9px 0 9px 30px;border-bottom:1px solid var(--line);position:relative;font-size:16px}
+.box li:before{content:"";position:absolute;left:0;top:11px;width:20px;height:20px;border-radius:50%;background:var(--olive) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' stroke='%23EBEA60' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.price{display:flex;align-items:baseline;justify-content:center;gap:14px;margin:4px 0 4px}
+.price s{color:var(--muted);font-size:22px}
+.price .tag{background:var(--chart);color:var(--olive);font-weight:800;font-size:46px;padding:2px 18px;border-radius:14px;line-height:1.2}
+.once{font-weight:600;margin-bottom:20px}
+.bump{font-size:14px;color:var(--muted);margin-top:14px}
+/* faq */
+details{background:#fff;border-radius:14px;margin-top:10px;border:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:18px 50px 18px 20px;font-weight:700;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:20px;top:12px;font-size:26px;color:var(--red);font-weight:400}
+details[open] summary:after{content:"\2212"}
+details .a{padding:0 20px 18px;font-size:16px}
+/* close + founder */
+.close{text-align:center;background:var(--olive);color:#f2f1e6}
+.close h2{color:#fff}
+.close h2 em{color:var(--chart)}
+.founder-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:36px;align-items:center}
+.founder-grid img.me{border-radius:20px}
+.endorse{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.endorse figure{background:#fff;border-radius:16px;padding:18px;font-size:14px}
+.endorse .p{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.endorse .p img{width:44px;height:44px;border-radius:50%}
+.endorse .p b{font-size:14px;display:block}
+.endorse .p span{font-size:12px;color:var(--muted)}
+.endorse q{font-style:italic}
+footer{padding:30px 0 110px;font-size:12px;color:var(--muted);text-align:center}
+/* sticky mobile cta */
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:none;align-items:center;gap:12px;z-index:50;box-shadow:0 -8px 24px rgba(0,0,0,.08);transform:translateY(110%);transition:transform .25s}
+.sticky.show{transform:none}
+.sticky .t{font-size:13px;line-height:1.25;flex:1}
+.sticky .t b{font-size:16px}
+.sticky .btn{padding:14px 20px;font-size:14px;box-shadow:none}
+.toast{position:fixed;left:50%;top:20px;transform:translate(-50%,-150%);background:var(--olive);color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;z-index:60;transition:transform .25s;max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+@media (max-width:860px){
+  section{padding:48px 0}
+  .hero{padding:28px 0 44px}
+  .hero-grid,.story-grid,.founder-grid,.fit,.vs{grid-template-columns:1fr}
+  .phone{max-width:240px;margin-top:8px}
+  .formats{grid-template-columns:1fr 1fr}
+  .shots,.gets{grid-template-columns:1fr}
+  .endorse{grid-template-columns:1fr}
+  .sticky{display:flex}
+  .wall{columns:auto;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-right:-20px;padding-right:20px}
+  .wall .tm{flex:0 0 82%;scroll-snap-align:start;margin-bottom:0}
+  .swipe{display:block!important}
+  .hero .btn{display:block;width:100%}
+}
+@media (max-width:420px){
+  body{font-size:16px}
+  .formats{grid-template-columns:1fr}
+  .results{grid-template-columns:1fr 1fr;gap:10px}
+  .res img{height:110px}
+  .box{padding:26px 18px}
+}
+</style>
+</head>
+<body>
+
+<div class="concept"><b>Concept draft</b> prepared for Elise Darma's review. Not published or approved by Elise. Buttons are for demonstration only.</div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">The 1-1-1-1 Method</span>
+      <h1>Stop posting everything. Post these <em>four</em> things.</h1>
+      <p class="sub"><b>One Reel. One Story. One carousel. One DM flow.</b> The four formats I use to turn followers into clients, without dancing on camera, chasing trends or burning out. All in one dashboard you open on your phone.</p>
+      <a class="btn cta" href="#offer">Get One &amp; Done for $67</a>
+      <p class="under">One payment. Instant access. 70 worked recipes inside.</p>
+      <a class="freelink" href="#free-recipe">Not sure yet? Open Recipe 1 free first &rarr;</a>
+      <div class="todo" id="free-recipe"><b>For Elise's team:</b> confirm a free Recipe 1 page (the full Riddle Reveal recipe, its video explainer and the real post, no email needed). This is the page's answer to "no refunds". If it won't exist, swap this link for a 14-day "do the work" guarantee, or cut it.</div>
+      <div class="trust">
+        <img src="https://assets.cdn.filesafe.space/qPpaxQ8R26K66D7dmsBu/media/62e91d1477c887a4fb990f67.webp" alt="Amy Porterfield" width="52" height="52">
+        <div><q>She knows her stuff when it comes to social media.</q><div class="who">Amy Porterfield, Online Marketing Made Easy</div></div>
+      </div>
+      <div class="stat-strip"><span>61,000+ paid students</span><span>No dancing, no trends</span><span>Phone, tablet or computer</span></div>
+    </div>
+    <div class="phone">
+      <img src="https://files.leadconnectorhq.com/file/6b2280a5918af07a53f348cb/p-recipe2.webp" alt="A One &amp; Done recipe on a phone" width="420" height="656">
+    </div>
+  </div>
+</header>
+
+<!-- PROBLEM -->
+<section class="problem">
+  <div class="wrap narrow">
+    <p class="q">New video trend? Five Stories a day? Another algorithm update?</p>
+    <p class="big">You do all of it, and you still get crickets. The difference isn't effort. <em style="color:var(--red)">It's focus.</em></p>
+  </div>
+</section>
+
+<!-- FOUNDER EXPERIMENT -->
+<section>
+  <div class="wrap story-grid">
+    <div class="photo">
+      <img src="https://assets.cdn.filesafe.space/qPpaxQ8R26K66D7dmsBu/media/685195c5a1b9600f8700b4c2.png" alt="Elise working on her laptop with her newborn" width="528" height="528" loading="lazy">
+    </div>
+    <div>
+      <h2>Why I stopped doing <em>everything</em></h2>
+      <p>As a new mom working 4 hours a day, I had no bandwidth for Instagram. So I ran an experiment: I stripped my Instagram down to four things and made each one great, instead of forty things that were fine.</p>
+      <p><b>Within 30 days:</b></p>
+      <div class="results">
+        <div class="res"><div class="n">~14,000</div><div class="l">Story views, 10x my usual</div><img src="https://assets.cdn.filesafe.space/qPpaxQ8R26K66D7dmsBu/media/6851988df2d46110a16b8b09.png" alt="Story views analytics" loading="lazy"></div>
+        <div class="res"><div class="n">3,000+</div><div class="l">new email subscribers</div><img src="https://assets.cdn.filesafe.space/qPpaxQ8R26K66D7dmsBu/media/68519922fdb70c029e899cd9.png" alt="Email subscriber counts" loading="lazy"></div>
+        <div class="res"><div class="n">2,161</div><div class="l">comments on one post</div><img src="https://assets.cdn.filesafe.space/qPpaxQ8R26K66D7dmsBu/media/6851994fa1b960e6c200bcb6.png" alt="Post comment counts" loading="lazy"></div>
+        <div class="res"><div class="n">80% less</div><div class="l">time on Instagram (34 min that day)</div><img src="https://assets.cdn.filesafe.space/qPpaxQ8R26K66D7dmsBu/media/685199e2f2d461239d6b8d02.png" alt="Screen time showing 34 minutes on social" loading="lazy"></div>
+      </div>
+      <div class="todo"><b>For Elise's team:</b> add daily product sales with the number and period from the sales dashboard screenshot, or leave it out. Also confirm your follower count when you ran this.</div>
+      <p class="honest">I ran this on an account with <b>[follower count]</b> followers, so I won't promise you 14,000 views. Here's what students with smaller accounts did with the same four formats.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STUDENTS -->
+<section class="students">
+  <div class="wrap">
+    <h2 class="narrow" style="text-align:center">What students did with <em>it</em></h2>
+    <div class="wall">
+      <figure class="tm"><img src="https://files.leadconnectorhq.com/file/6b2280af5420d791db62a928/tm-natasa.webp" alt="Natasa: got to 45k and 23k views with 2 reels" width="640" height="390" loading="lazy"><figcaption>Nataša<span>New profile. 45k and 23k views on two Reels with DM automation.</span></figcaption></figure>
+      <figure class="tm"><img src="https://files.leadconnectorhq.com/file/6b2280ad5420d791db62a8d1/tm-lekha.webp" alt="Lekha's message: first time ever I got a sale from my story" width="640" height="562" loading="lazy"><figcaption>Lekha, @CrazyPlannerLady<span>Her first ever sale from a Story.</span></figcaption></figure>
+      <figure class="tm"><img src="https://files.leadconnectorhq.com/file/6b2280b1924ea573a01c6827/tm-sabrina31.webp" alt="Sabrina's message: it actually went up to 3.1k views" width="640" height="728" loading="lazy"><figcaption>Sabrina Mabel, Embodied Emotional Intelligence Coach<span>Stuck for 3 years, then a Reel at 3.1k views.</span></figcaption></figure>
+      <figure class="tm"><img src="https://files.leadconnectorhq.com/file/6b2280aa6d7ec56cae189131/tm-akeena.webp" alt="Akeena: posted every day and have next week planned" width="640" height="191" loading="lazy"><figcaption>Akeena<span>Posting every day, next week already planned.</span></figcaption></figure>
+      <figure class="tm"><img src="https://files.leadconnectorhq.com/file/6b2280b318af561da10a0a67/tm-vahn.webp" alt="Vahn: never had so many people commenting" width="640" height="437" loading="lazy"><figcaption>Vahn<span>First Reel with the templates: more comments than ever.</span></figcaption></figure>
+      <div class="tm todo" style="margin-top:0"><b>For Elise's team:</b> add 3 student results with a booked client or a sale (name, niche, followers before, which format, what happened, date). At least one service provider and one product seller. This is the biggest gap on the page.</div>
+    </div>
+    <p class="swipe">Swipe for more &rarr;</p>
+  </div>
+</section>
+
+<!-- FOUR FORMATS -->
+<section>
+  <div class="wrap">
+    <h2 class="narrow" style="text-align:center">Four formats. Each one has <em>one</em> job.</h2>
+    <p class="narrow muted" style="text-align:center">Together they take a stranger all the way to a client.</p>
+    <div class="formats">
+      <div class="fmt"><span class="num">1</span><div class="job">Gets attention</div><h3>The Riddle Reveal Reel</h3><p>The Reel style that stops scrollers and creates curiosity. Works with or without showing your face.</p></div>
+      <div class="fmt"><span class="num">2</span><div class="job">Keeps you top of mind</div><h3>The Story Seller</h3><p>One Story a day. The format behind my ~14,000 Story views.</p></div>
+      <div class="fmt"><span class="num">3</span><div class="job">Builds trust</div><h3>The Conversion Carousel</h3><p>One carousel template, built to start conversations in the comments.</p></div>
+      <div class="fmt"><span class="num">4</span><div class="job">Closes the sale</div><h3>The Carpe DM flow</h3><p>The DM flow that closes leads and sales around the clock, with no cold outreach.</p></div>
+    </div>
+    <div class="todo"><b>For Elise's team:</b> name the DM tool (Manychat?) and whether its free plan covers the flow. Say if the 2,161-comment post was a carousel.</div>
+  </div>
+</section>
+
+<!-- INSIDE -->
+<section class="inside">
+  <div class="wrap">
+    <h2 class="narrow" style="text-align:center">What's <em>inside</em></h2>
+    <div class="shots">
+      <figure><img src="https://files.leadconnectorhq.com/file/6b2280a75420d791db62a810/t-start.webp" alt="Start here: the dashboard home" width="1400" height="851" loading="lazy"><figcaption>The dashboard: open it on your phone, tablet or computer</figcaption></figure>
+      <figure><img src="https://files.leadconnectorhq.com/file/6b2280a7f9bff88924279f5a/t-recipe.webp" alt="A recipe: the video explainer and the real post" loading="lazy"><figcaption>Every recipe: a video explainer, the real post it made, and an AI prompt</figcaption></figure>
+    </div>
+    <ul class="gets">
+      <li><b>4 video trainings</b>, one per format: why it works and how to make it</li>
+      <li><b>70 recipes</b>: 20 Reels, 20 carousels, 30 Stories</li>
+      <li><b>7-Day Implementation Guide</b>: all four formats live in week one</li>
+      <li><b>Your First 7 Reels</b>: the exact Reels to post first</li>
+      <li><b>Make The Templates Your Own</b>: prompts to fit any recipe to your brand</li>
+      <li><b>Write Fast Captions</b>: my caption process</li>
+      <li><b>Make Money From Instagram</b>: connect your posts to sales</li>
+      <li><b>My brand tab</b>: fill in your details once</li>
+    </ul>
+    <p class="start">You don't need all 70. Start with Recipe 1 and Day 1 of the 7-Day Guide. The rest is a library you come back to.</p>
+  </div>
+</section>
+
+<!-- NOT A TEMPLATE PACK -->
+<section>
+  <div class="wrap narrow">
+    <h2 style="text-align:center">Is this another <em>template</em> pack?</h2>
+    <div class="vs">
+      <div class="them"><h3>A template pack</h3><ul><li>Gives you finished posts</li><li>Post them once, then you're back at a blank screen</li></ul></div>
+      <div class="us"><h3>A recipe</h3><ul><li>The hook, caption and call to action work again next week, on a new topic</li><li>You learn why each format works, so you can keep going</li></ul></div>
+    </div>
+    <p class="pull">"I'm getting better results with it than any other social media process we have tried so far!"<span>Abbey, student</span></p>
+  </div>
+</section>
+
+<!-- FIT -->
+<section style="padding-top:0">
+  <div class="wrap narrow">
+    <h2 style="text-align:center">Made for coaches, service providers and <em>product</em> brands</h2>
+    <div class="fit">
+      <div class="yes"><ul>
+        <li>You feel behind on Instagram <i>(you're not)</i></li>
+        <li>You have under 1,000 followers <i>(that's plenty)</i></li>
+        <li>You hate dancing and pointing <i>(not required)</i></li>
+        <li>You want clients and sales, not just likes</li>
+      </ul></div>
+      <div class="no"><h3>Skip it if</h3><p class="small">you want to go viral with trends and challenges, or you're looking for a 40-module course.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section class="offer" id="offer">
+  <div class="wrap">
+    <div class="box">
+      <img class="mock" src="https://assets.cdn.filesafe.space/qPpaxQ8R26K66D7dmsBu/media/685193021d27cf52c7083ae3.png" alt="The One &amp; Done trainings and templates" width="980" height="539" loading="lazy">
+      <h2 style="font-size:clamp(24px,3.6vw,32px)">Everything, <em>one</em> price</h2>
+      <ul>
+        <li>4 video trainings, one per format</li>
+        <li>70 recipes, each with a video explainer, the real post and an AI prompt</li>
+        <li>The One &amp; Done dashboard, on any device</li>
+        <li>5 bonuses, including the 7-Day Implementation Guide</li>
+      </ul>
+      <div class="price"><s>$197</s><span class="tag">$67</span></div>
+      <p class="once">One payment. Instant access.</p>
+      <a class="btn full checkout" href="#">Get One &amp; Done now</a>
+      <p class="bump">Optional at checkout: the Evergreen Audio Vault, 400 business-friendly audio tracks, for $27.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap narrow">
+    <h2 style="text-align:center">Questions</h2>
+    <details><summary>Do I need a big following?</summary><div class="a">No. Nataša started on a new profile. <span class="todo" style="display:block">Confirm and name one student with under 500 followers who booked a client.</span></div></details>
+    <details><summary>How much time does it take?</summary><div class="a">About 30 to 60 minutes a week once you've set it up. The 7-Day Implementation Guide walks you through the first week. <span class="todo" style="display:block">Confirm what the weekly time covers and the minutes per day in week one.</span></div></details>
+    <details><summary>Do I need ChatGPT or Claude?</summary><div class="a">No. The dashboard works without either. The AI prompts are there to copy into whichever tool you like. There's also an optional Claude version that rewrites all 70 recipes for your business. It needs the Claude desktop app on a paid Claude plan, which you'd pay Claude for, not me.</div></details>
+    <details><summary>I hate showing my face.</summary><div class="a">The Riddle Reveal Reel works with or without your face. <span class="todo" style="display:block">Confirm the same for the Story Seller and the carousel.</span></div></details>
+    <details><summary>Does it work on my phone?</summary><div class="a">Yes: phone, tablet and computer. Your progress and business details are saved on the device you use. <span class="todo" style="display:block">Confirm whether they can move to another device.</span></div></details>
+    <details><summary>I'm not techy.</summary><div class="a">If you can text a friend and post on Instagram now, you can do this.</div></details>
+    <details><summary>Can I get a refund?</summary><div class="a">No. Access is instant and digital, so all sales are final. So look first: open Recipe 1 free, the full recipe and the real post, no email needed. If it doesn't fit your business, you've lost nothing. <span class="todo" style="display:block">Needs the free Recipe 1 page, or a 14-day guarantee if Elise approves one.</span></div></details>
+  </div>
+</section>
+
+<!-- CLOSE -->
+<section class="close">
+  <div class="wrap narrow">
+    <h2>You don't need more content. You need the right <em>four</em>.</h2>
+    <p style="margin:6px 0 26px">Every week you keep posting everything is another week of crickets. Start with four formats and get your evenings back.</p>
+    <a class="btn cta" href="#offer">Get One &amp; Done for $67</a>
+  </div>
+</section>
+
+<!-- FOUNDER -->
+<section>
+  <div class="wrap">
+    <div class="founder-grid">
+      <img class="me" src="https://assets.cdn.filesafe.space/qPpaxQ8R26K66D7dmsBu/media/6851b3df3112ad2cf07b3adc.png" alt="Elise holding her laptop" width="802" height="671" loading="lazy">
+      <div>
+        <h2>Hi, I'm <em>Elise</em></h2>
+        <p>I've worked with over 61,000 paid students, helping them grow on social media efficiently and profitably. One &amp; Done is how I run my own Instagram.</p>
+      </div>
+    </div>
+    <div class="endorse">
+      <figure><div class="p"><img src="https://assets.cdn.filesafe.space/qPpaxQ8R26K66D7dmsBu/media/62e91d1477c887a4fb990f67.webp" alt="Amy Porterfield" loading="lazy"><div><b>Amy Porterfield</b><span>Online Marketing Made Easy</span></div></div><q>This is one of my most favorite episodes. She knows her stuff when it comes to social media.</q></figure>
+      <figure><div class="p"><img src="https://assets.cdn.filesafe.space/qPpaxQ8R26K66D7dmsBu/media/62e91d2e52224b008c2bb655.webp" alt="Michael Stelzner" loading="lazy"><div><b>Michael Stelzner</b><span>Social Media Examiner</span></div></div><q>Elise is an amazing Instagram expert and teacher. She's smart, articulate and very focused. That's why we keep asking her to present at our various events.</q></figure>
+      <figure><div class="p"><img src="https://assets.cdn.filesafe.space/qPpaxQ8R26K66D7dmsBu/media/6851ba3e9e75a83ee17b08be.png" alt="Jess Catorc" loading="lazy"><div><b>Jess Catorc</b><span>Teachable</span></div></div><q>She is not just an expert in her field, but also has a gift for sharing that knowledge in an easy to understand, actionable way.</q></figure>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">The testimonials, examples and photos used are of actual clients. They are not intended to represent or guarantee that current or future clients will achieve the same results. This site is in no way sponsored, administered or associated with Instagram, Inc.</footer>
+
+<div class="sticky" id="sticky"><div class="t"><b>One &amp; Done, $67</b><br>4 formats, 70 recipes, one payment</div><a class="btn cta" href="#offer">Get it</a></div>
+<div class="toast" id="toast">Concept only: this button goes to oneanddone.co/checkout once Elise approves.</div>
+
+<script>
+(function(){
+  var s=document.getElementById('sticky'),hero=document.querySelector('.hero'),offer=document.getElementById('offer');
+  var heroGone=false,offerIn=false;
+  function upd(){s.classList.toggle('show',heroGone&&!offerIn)}
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){heroGone=!e[0].isIntersecting;upd()}).observe(hero);
+    new IntersectionObserver(function(e){offerIn=e[0].isIntersecting;upd()}).observe(offer);
+  }
+  var t=document.getElementById('toast');
+  document.querySelectorAll('.checkout').forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();t.classList.add('show');setTimeout(function(){t.classList.remove('show')},3200)})});
+})();
+</script>
+</body>
+</html>
