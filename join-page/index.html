@@ -40,6 +40,12 @@ p+p{margin-top:14px}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
 .hero .sub{font-size:19px;margin:18px 0 26px;max-width:560px}
 .hero .sub b{font-weight:700}
+.g-line{display:flex;gap:12px;align-items:center;margin-top:16px;max-width:520px;font-size:15px;line-height:1.4}
+.seal{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--olive);color:var(--chart);font-weight:800;font-size:17px;box-shadow:0 0 0 3px var(--chart) inset}
+.seal.big{width:64px;height:64px;font-size:24px}
+.gbox{display:flex;gap:16px;align-items:flex-start;text-align:left;background:var(--soft);border:2px solid var(--olive);border-radius:18px;padding:18px;margin-top:20px}
+.gbox h3{font-size:17px}
+.gbox p{font-size:15px}
 .freelink{display:inline-block;margin-top:4px;padding:12px 0;font-size:15px;font-weight:600;color:var(--mauve-ink)}
 .phone{position:relative;justify-self:center;max-width:300px}
 .phone img{border-radius:28px;box-shadow:0 24px 60px rgba(40,53,27,.25)}
@@ -179,10 +185,9 @@ footer{padding:30px 0 110px;font-size:12px;color:var(--muted);text-align:center}
       <span class="eyebrow">The 1-1-1-1 Method</span>
       <h1>Stop posting everything. Post these <em>four</em> things.</h1>
       <p class="sub"><b>One Reel. One Story. One carousel. One DM flow.</b> The four formats I use to turn followers into clients, without dancing on camera, chasing trends or burning out. All in one dashboard you open on your phone.</p>
-      <a class="btn cta" href="#offer">Get One &amp; Done for $67</a>
+      <a class="btn cta checkout" href="#">Get One &amp; Done for $67</a>
       <p class="under">One payment. Instant access. 70 worked recipes inside.</p>
-      <a class="freelink" href="#free-recipe">Not sure yet? Open Recipe 1 free first &rarr;</a>
-      <div class="todo" id="free-recipe"><b>For Elise's team:</b> confirm a free Recipe 1 page (the full Riddle Reveal recipe, its video explainer and the real post, no email needed). This is the page's answer to "no refunds". If it won't exist, swap this link for a 14-day "do the work" guarantee, or cut it.</div>
+      <p class="g-line"><span class="seal">14</span><span><b>14-day "do the work" guarantee.</b> Post your first recipes. If it doesn't fit your business, get every cent back.</span></p>
       <div class="trust">
         <img src="https://assets.cdn.filesafe.space/qPpaxQ8R26K66D7dmsBu/media/62e91d1477c887a4fb990f67.webp" alt="Amy Porterfield" width="52" height="52">
         <div><q>She knows her stuff when it comes to social media.</q><div class="who">Amy Porterfield, Online Marketing Made Easy</div></div>
@@ -321,6 +326,8 @@ footer{padding:30px 0 110px;font-size:12px;color:var(--muted);text-align:center}
       <div class="price"><s>$197</s><span class="tag">$67</span></div>
       <p class="once">One payment. Instant access.</p>
       <a class="btn full checkout" href="#">Get One &amp; Done now</a>
+      <div class="gbox"><span class="seal big">14</span><div><h3>The 14-day "do the work" guarantee</h3><p>Open the dashboard, post Recipe 1 and follow the 7-Day Implementation Guide. If One &amp; Done doesn't fit your business, email us within 14 days and you get every cent back.</p></div></div>
+      <div class="todo" style="text-align:left"><b>For Elise's team:</b> this guarantee needs your approval. Your current policy is no refunds. Confirm the 14 days, what "do the work" means, and the support email.</div>
       <p class="bump">Optional at checkout: the Evergreen Audio Vault, 400 business-friendly audio tracks, for $27.</p>
     </div>
   </div>
@@ -330,13 +337,14 @@ footer{padding:30px 0 110px;font-size:12px;color:var(--muted);text-align:center}
 <section>
   <div class="wrap narrow">
     <h2 style="text-align:center">Questions</h2>
+    <details><summary>What if it doesn't work for me?</summary><div class="a">You're covered by the 14-day "do the work" guarantee. Post your first recipes and follow the 7-Day Guide. If it doesn't fit your business, email us within 14 days for a full refund.</div></details>
     <details><summary>Do I need a big following?</summary><div class="a">No. Nataša started on a new profile. <span class="todo" style="display:block">Confirm and name one student with under 500 followers who booked a client.</span></div></details>
     <details><summary>How much time does it take?</summary><div class="a">About 30 to 60 minutes a week once you've set it up. The 7-Day Implementation Guide walks you through the first week. <span class="todo" style="display:block">Confirm what the weekly time covers and the minutes per day in week one.</span></div></details>
     <details><summary>Do I need ChatGPT or Claude?</summary><div class="a">No. The dashboard works without either. The AI prompts are there to copy into whichever tool you like. There's also an optional Claude version that rewrites all 70 recipes for your business. It needs the Claude desktop app on a paid Claude plan, which you'd pay Claude for, not me.</div></details>
     <details><summary>I hate showing my face.</summary><div class="a">The Riddle Reveal Reel works with or without your face. <span class="todo" style="display:block">Confirm the same for the Story Seller and the carousel.</span></div></details>
     <details><summary>Does it work on my phone?</summary><div class="a">Yes: phone, tablet and computer. Your progress and business details are saved on the device you use. <span class="todo" style="display:block">Confirm whether they can move to another device.</span></div></details>
     <details><summary>I'm not techy.</summary><div class="a">If you can text a friend and post on Instagram now, you can do this.</div></details>
-    <details><summary>Can I get a refund?</summary><div class="a">No. Access is instant and digital, so all sales are final. So look first: open Recipe 1 free, the full recipe and the real post, no email needed. If it doesn't fit your business, you've lost nothing. <span class="todo" style="display:block">Needs the free Recipe 1 page, or a 14-day guarantee if Elise approves one.</span></div></details>
+    
   </div>
 </section>
 
@@ -345,7 +353,8 @@ footer{padding:30px 0 110px;font-size:12px;color:var(--muted);text-align:center}
   <div class="wrap narrow">
     <h2>You don't need more content. You need the right <em>four</em>.</h2>
     <p style="margin:6px 0 26px">Every week you keep posting everything is another week of crickets. Start with four formats and get your evenings back.</p>
-    <a class="btn cta" href="#offer">Get One &amp; Done for $67</a>
+    <a class="btn cta checkout" href="#">Get One &amp; Done for $67</a>
+    <p style="margin-top:14px;font-size:14px;color:#dcdccf">Covered by the 14-day "do the work" guarantee.</p>
   </div>
 </section>
 
@@ -369,7 +378,7 @@ footer{padding:30px 0 110px;font-size:12px;color:var(--muted);text-align:center}
 
 <footer class="wrap">The testimonials, examples and photos used are of actual clients. They are not intended to represent or guarantee that current or future clients will achieve the same results. This site is in no way sponsored, administered or associated with Instagram, Inc.</footer>
 
-<div class="sticky" id="sticky"><div class="t"><b>One &amp; Done, $67</b><br>4 formats, 70 recipes, one payment</div><a class="btn cta" href="#offer">Get it</a></div>
+<div class="sticky" id="sticky"><div class="t"><b>One &amp; Done, $67</b><br>14-day guarantee. One payment.</div><a class="btn cta checkout" href="#">Get it</a></div>
 <div class="toast" id="toast">Concept only: this button goes to oneanddone.co/checkout once Elise approves.</div>
 
 <script>
